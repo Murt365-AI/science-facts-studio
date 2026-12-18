@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Science Facts Studio</title>
+<meta name="claude:search" content="The website of a small studio that makes short vertical science videos for YouTube Shorts, TikTok and Instagram Reels. Visitors see recent videos in phone frames, how each video is researched and made, and the studio's terms of service, privacy policy and data deletion instructions. Deep sea-blue pages with sky-blue and pink accents, like a polished app landing page with its legal pages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--deep:#071a2e;--band:#0d2d4d;--ink:#eef5fb;--soft:#b9cbdc;--sky:#8fd3ff;--pink:#ff5c8a;--line:#ffffff1f}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sky);text-underline-offset:3px}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+/* nav */
+.top{position:sticky;top:0;z-index:5;background:#0a2540e6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:18px}
+.brand svg{width:30px;height:30px;flex:none}
+.top nav{display:flex;flex-wrap:wrap;gap:2px}
+.top nav a{color:var(--soft);text-decoration:none;font-size:15px;font-weight:600;padding:0 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+.top nav a:hover,.top nav a:focus-visible{color:var(--ink);background:#ffffff12;outline:none}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 85% 10%,#14457a 0,var(--bg) 60%);padding-top:clamp(32px,5vw,72px);padding-bottom:0;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.hero .copy{padding-bottom:clamp(40px,6vw,96px);align-self:center}
+h1{font-weight:300;font-size:clamp(40px,5.6vw,68px);line-height:1.03;margin:0 0 22px;letter-spacing:-.02em}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--soft);max-width:30em;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink)}
+.btn.p{background:var(--pink);border-color:var(--pink);color:#2a0612}
+.btn:hover,.btn:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.phones{position:relative;height:clamp(380px,44vw,560px)}
+.phone{position:absolute;bottom:-40px;width:clamp(170px,19vw,250px);aspect-ratio:9/19.5;border-radius:34px;background:#05111f;padding:9px;box-shadow:0 30px 60px #0008,inset 0 0 0 1.5px #ffffff2a}
+.phone img{width:100%;height:100%;object-fit:cover;border-radius:26px}
+.phone::before{content:"";position:absolute;top:16px;left:50%;width:30%;height:16px;margin-left:-15%;border-radius:10px;background:#05111f;z-index:1}
+.phone.a{left:6%;transform:rotate(-6deg);opacity:.92}
+.phone.b{right:6%;bottom:-10px;z-index:2}
+.badge{position:absolute;z-index:3;left:0;bottom:22%;background:#fff;color:#0a2540;border-radius:14px;padding:10px 14px;font-size:14px;line-height:1.3;box-shadow:0 14px 30px #0006;max-width:210px}
+.badge b{display:block;color:var(--pink);font-size:15px}
+/* sections */
+h2{font-weight:300;font-size:clamp(32px,3.6vw,46px);line-height:1.05;margin:0 0 14px;letter-spacing:-.015em}
+.sub{color:var(--soft);max-width:44em;margin:0 0 36px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;border-radius:18px;overflow:hidden}
+.steps div{background:var(--band);padding:24px 20px 26px}
+.steps i{display:block;font-style:normal;color:var(--sky);font-size:30px;font-weight:300;line-height:1;margin-bottom:14px}
+.steps b{display:block;font-size:18px;margin-bottom:6px}
+.steps span{color:var(--soft);font-size:15px}
+.vids{background:var(--deep)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.grid figure{margin:0}
+.grid img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;box-shadow:inset 0 0 0 1px var(--line)}
+.grid figcaption{margin-top:12px;font-weight:600;line-height:1.35}
+.grid small{display:block;color:var(--soft);font-weight:400;font-size:14px;margin-top:4px}
+.plats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.plats div{border-top:2px solid var(--sky);padding-top:18px}
+.plats b{font-size:20px;display:block;margin-bottom:6px}
+.plats p{color:var(--soft);margin:0;font-size:16px}
+/* legal */
+.legal{background:#f7f9fc;color:#14212f;color-scheme:light}
+.legal a{color:#0b5fa5}
+.legal .in{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px}
+.toc{position:sticky;top:96px;align-self:start;font-size:15px}
+.toc b{display:block;margin-bottom:10px;color:#5a6b7d;font-weight:600}
+.toc a{display:flex;align-items:center;min-height:40px;color:#14212f;text-decoration:none;border-left:2px solid #d5dde6;padding-left:14px}
+.toc a:hover,.toc a:focus-visible{border-color:var(--pink);outline:none}
+.doc{max-width:760px}
+.doc section+section{margin-top:72px;padding-top:56px;border-top:1px solid #dbe2ea}
+.doc h2{color:#0a2540}
+.meta{color:#5a6b7d;font-size:15px;margin:0 0 28px}
+.doc h3{font-size:19px;margin:34px 0 8px;color:#0a2540}
+.doc p,.doc li{color:#25364a}
+.doc ul{padding-left:20px}
+.doc li{margin-bottom:6px}
+.blank{background:#ffe3ec;color:#8a1538;border-radius:4px;padding:1px 6px;font-weight:600}
+.tw{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid #dbe2ea}
+th{color:#5a6b7d;font-weight:600}
+.note{background:#e8f4fd;border-radius:12px;padding:16px 18px;margin:18px 0}
+footer{background:var(--deep);color:var(--soft);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer a{color:var(--ink);text-decoration:none}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps div:last-child{grid-column:1/-1}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.legal .in{grid-template-columns:1fr}.toc{position:static}}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr}.hero .copy{padding-bottom:0}.phones{height:420px}.plats{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid #dbe2ea}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:#5a6b7d;white-space:normal}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="in">
+  <a class="brand" href="#top" aria-label="Science Facts Studio, home">
+   <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#8fd3ff"/><path d="M8 20a9 9 0 0 0 16 0" fill="none" stroke="#0a2540" stroke-width="2.4" stroke-linecap="round"/><circle cx="21" cy="11" r="3.2" fill="#ff5c8a"/></svg>
+   Science Facts Studio
+  </a>
+  <nav aria-label="Main">
+   <a href="#how">How we work</a><a href="#videos">Videos</a><a href="#terms">Terms</a><a href="#privacy">Privacy</a><a href="#deletion">Data deletion</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+ <div class="in">
+  <div class="copy">
+   <h1>Thirty seconds that change how you see the world</h1>
+   <p class="lede">We make short, carefully checked science videos about nature, space and the everyday world, and publish them as YouTube Shorts, TikToks and Instagram Reels.</p>
+   <div class="cta"><a class="btn p" href="#videos">See recent videos</a><a class="btn" href="#privacy">Privacy policy</a></div>
+  </div>
+  <div class="phones" aria-hidden="true">
+   <div class="phone a"><img src="img/supermoon-horizon-illusion.jpg" alt=""></div>
+   <div class="phone b"><img src="img/lightning-hotter-than-sun.jpg" alt=""></div>
+   <div class="badge"><b>Fact-checked</b>Every claim traced to a published source before we film.</div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="how">
+ <div class="in">
+  <h2>How a video is made</h2>
+  <p class="sub">Each video goes through the same five steps. Nothing is published until a person has watched the finished cut and approved it.</p>
+  <div class="steps">
+   <div><i>1</i><b>Research</b><span>We pick one surprising, true fact and check it isn't something we've covered.</span></div>
+   <div><i>2</i><b>Fact-check</b><span>Every claim is matched to a scientific or official source; anything unclear is cut.</span></div>
+   <div><i>3</i><b>Produce</b><span>Licensed stock footage, original music and a clearly synthetic narrator voice.</span></div>
+   <div><i>4</i><b>Review</b><span>Frame-by-frame checks for accuracy, captions, sound levels and footage that fits.</span></div>
+   <div><i>5</i><b>Publish</b><span>Approved videos are posted to our own channels through each platform's official API.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band vids" id="videos">
+ <div class="in">
+  <h2>Recent videos</h2>
+  <p class="sub">A few from our first batch, December 2026.</p>
+  <div class="grid">
+   <figure><img src="img/lightning-hotter-than-sun.jpg" alt="Lightning over rooftops at night, with the caption Thunder is air exploding" loading="lazy"><figcaption>Thunder is air exploding<small>Lightning heats air to about five times the Sun's surface temperature</small></figcaption></figure>
+   <figure><img src="img/supermoon-horizon-illusion.jpg" alt="An orange full moon low over palm leaves, with the caption Dec 23 supermoon? Mostly your brain" loading="lazy"><figcaption>The giant moon is your brain<small>Why the moon looks huge on the horizon</small></figcaption></figure>
+   <figure><img src="img/reindeer-eyes-turn-blue.jpg" alt="A reindeer in a snowy forest tinted blue, with the caption Gold to blue" loading="lazy"><figcaption>Reindeer eyes turn blue in winter<small>The reflective layer behind the retina changes colour</small></figcaption></figure>
+   <figure><img src="img/snow-is-not-white.jpg" alt="A deep snowbank with the caption Every crystal is clear" loading="lazy"><figcaption>Every snow crystal is clear<small>Snow looks white because it scatters all colours of light</small></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="in">
+  <h2>Where we publish</h2>
+  <p class="sub">The studio publishes only to channels it owns and operates. We don't run ads on this site, sell anything, or collect data from viewers.</p>
+  <div class="plats">
+   <div><b>YouTube Shorts</b><p>Uploaded with the YouTube Data API. Titles carry the full fact; descriptions list sources and footage credits.</p></div>
+   <div><b>TikTok</b><p>Posted with TikTok's Content Posting API, with captions, privacy settings and AI-content labels set on every post.</p></div>
+   <div><b>Instagram Reels</b><p>Published to our professional account with the Instagram API, with a cover frame and credits in the caption.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band legal">
+ <div class="in">
+  <aside class="toc" aria-label="Legal pages">
+   <b>Legal</b>
+   <a href="#terms">Terms of service</a>
+   <a href="#privacy">Privacy policy</a>
+   <a href="#deletion">Data deletion</a>
+   <a href="#contact">Contact</a>
+  </aside>
+  <div class="doc">
+
+   <section id="terms">
+    <h2>Terms of service</h2>
+    <p class="meta">Effective 18 December 2026 · Last updated 18 December 2026</p>
+    <p>These terms govern your use of the Science Facts Studio website and of the Science Facts Studio publishing application (together, "the Service"). The Service is operated by <span class="blank">owner's full name</span>, Norway ("we", "us"). By using the Service, or by connecting a TikTok, YouTube or Instagram account to it, you agree to these terms.</p>
+
+    <h3>1. What the Service does</h3>
+    <p>The application lets an authorised account holder connect a TikTok, YouTube or Instagram account and publish short videos produced by the studio to that account, set captions and privacy options, and view the performance of those posts. It is used to publish to channels operated by the studio. The website gives information about the studio and its videos.</p>
+
+    <h3>2. Accounts and eligibility</h3>
+    <p>You may connect an account only if you own it or are authorised to manage it, and you must be at least 18 years old. You can disconnect an account at any time (see <a href="#deletion">Data deletion</a>). You are responsible for keeping your platform login secure.</p>
+
+    <h3>3. Platform terms</h3>
+    <p>When you connect an account, the platform's own terms continue to apply. By using the Service you agree to be bound by the <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>, the <a href="https://www.tiktok.com/legal/page/global/terms-of-service/en" rel="noopener">TikTok Terms of Service</a> and the <a href="https://help.instagram.com/581066165581870" rel="noopener">Instagram Terms of Use</a>, as relevant. The Service uses YouTube API Services, the TikTok Content Posting API and the Instagram API, and is not endorsed by or affiliated with Google, YouTube, TikTok or Meta.</p>
+
+    <h3>4. Content and acceptable use</h3>
+    <ul>
+     <li>Only content you have the right to publish may be posted through the Service. Studio videos use footage under the Pexels and Pixabay licences, public-domain or CC0 material, original or licensed music, and synthetic narration.</li>
+     <li>Content must follow each platform's community guidelines, including rules on labelling AI-generated or synthetic content and on branded content.</li>
+     <li>You may not use the Service to post spam, to post to accounts you don't control, to misrepresent your identity, or to break any law.</li>
+    </ul>
+
+    <h3>5. Our content</h3>
+    <p>The studio's scripts, edits, graphics and music remain our property or that of their licensors. You may share links to our videos; you may not re-upload them as your own. Videos are for general information and education and are not professional, medical or safety advice.</p>
+
+    <h3>6. Availability and changes</h3>
+    <p>We may change, suspend or stop the Service at any time. Features depend on the platforms' APIs, which may change or limit access without notice.</p>
+
+    <h3>7. Disclaimer and liability</h3>
+    <p>The Service is provided "as is" and "as available", without warranties of any kind. To the fullest extent permitted by law, we are not liable for indirect or consequential loss, or for loss caused by the platforms or their APIs. Nothing in these terms limits liability that cannot be limited under Norwegian law.</p>
+
+    <h3>8. Ending use</h3>
+    <p>You may stop using the Service at any time by disconnecting your account. We may suspend access that breaks these terms. Sections 5 and 7 continue to apply after use ends.</p>
+
+    <h3>9. Governing law</h3>
+    <p>These terms are governed by Norwegian law. Disputes go to the Norwegian courts, without affecting any mandatory consumer rights you have where you live.</p>
+
+    <h3>10. Changes to these terms</h3>
+    <p>We will post any change on this page and update the date above. Significant changes will be shown in the application before they take effect.</p>
+   </section>
+
+   <section id="privacy">
+    <h2>Privacy policy</h2>
+    <p class="meta">Effective 18 December 2026 · Last updated 18 December 2026</p>
+    <p>This policy explains what personal data Science Facts Studio processes, why, and your rights. It covers this website and the Science Facts Studio publishing application.</p>
+
+    <h3>Who is responsible</h3>
+    <p>The data controller is <span class="blank">owner's full name</span>, Norway. Contact: <span class="blank">contact email</span>.</p>
+
+    <h3>This website</h3>
+    <p>The website sets no cookies, runs no analytics or advertising, and has no forms. Like any website, the server that delivers it may briefly log technical data such as IP address and browser type to keep the service secure; we don't use that data to identify you.</p>
+
+    <h3>Data we receive when you connect an account</h3>
+    <p>When an account holder connects an account, they choose to grant the application access through the platform's own sign-in screen. We receive only what those permissions allow:</p>
+    <div class="tw">
+    <table class="stack">
+     <thead><tr><th>Platform</th><th>Permissions</th><th>Data received</th><th>Used to</th></tr></thead>
+     <tbody>
+      <tr><td>TikTok</td><td>user.info.basic, video.publish, video.list</td><td>Account ID (open_id), display name, avatar; IDs and statistics of videos posted</td><td>Show which account is connected, publish videos, read their views and likes</td></tr>
+      <tr><td>YouTube</td><td>youtube.upload, youtube.readonly</td><td>Channel ID and name; IDs and statistics of uploaded videos</td><td>Upload videos to the channel and read their performance</td></tr>
+      <tr><td>Instagram</td><td>instagram_business_basic, instagram_business_content_publish, instagram_business_manage_insights</td><td>Professional account ID, username; IDs and insights of published Reels</td><td>Publish Reels and read their performance</td></tr>
+     </tbody>
+    </table>
+    </div>
+    <p>We also store the access and refresh tokens issued by each platform, so the application can act on the account holder's instruction. We don't receive passwords, and we don't collect data about viewers, followers or other users.</p>
+
+    <h3>How we use it, and our legal basis</h3>
+    <p>We use this data only to provide the Service: publishing the account holder's chosen videos and showing how they perform. The legal basis is performance of our agreement with the account holder (GDPR Article 6(1)(b)). We don't use it for advertising, profiling or training AI models, and we make no automated decisions about anyone.</p>
+
+    <h3>Sharing</h3>
+    <p>We don't sell, rent or share personal data. Data is sent only to the platform it came from, when we publish or read statistics there. It is never transferred to other parties except where the law requires it.</p>
+
+    <h3>Storage, security and retention</h3>
+    <ul>
+     <li>Tokens are kept in an encrypted secrets store with access limited to the operator, never in source code or public files.</li>
+     <li>Tokens are deleted when an account is disconnected or access is revoked, and in any case within 30 days.</li>
+     <li>Post statistics are kept for up to 24 months to compare performance over time, then deleted.</li>
+    </ul>
+
+    <h3>YouTube API Services</h3>
+    <p>The application uses YouTube API Services. By connecting a YouTube account you agree to the <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>, and Google's use of your data is governed by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. You can revoke the application's access to your Google account at any time from the <a href="https://security.google.com/settings/security/permissions" rel="noopener">Google security settings page</a>. The application doesn't store or read cookies or other information on your device.</p>
+    <p class="note">The use and transfer of information received from Google APIs to any other app adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h3>TikTok and Instagram</h3>
+    <p>TikTok's processing of your data is governed by the <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/en" rel="noopener">TikTok Privacy Policy</a>, and Meta's by the <a href="https://privacycenter.instagram.com/policy" rel="noopener">Instagram Privacy Policy</a>. Content we publish to TikTok is posted only after the account holder has reviewed it and chosen its caption and privacy setting.</p>
+
+    <h3>Your rights</h3>
+    <p>You have the right to access, correct, delete or export your data, to object to or restrict its processing, and to withdraw consent by disconnecting your account. Contact us to use these rights; we reply within 30 days. You may also complain to the Norwegian Data Protection Authority, <a href="https://www.datatilsynet.no/en/" rel="noopener">Datatilsynet</a>.</p>
+
+    <h3>Children</h3>
+    <p>The application is not for anyone under 18, and we don't knowingly process children's data.</p>
+
+    <h3>Changes</h3>
+    <p>We will post changes on this page and update the date above.</p>
+   </section>
+
+   <section id="deletion">
+    <h2>Data deletion</h2>
+    <p class="meta">How to remove the application's access and delete your data</p>
+    <h3>1. Remove access on the platform</h3>
+    <ul>
+     <li><b>TikTok:</b> Profile → Menu → Settings and privacy → Security and permissions → Apps and services permissions → select Science Facts Studio → Remove access.</li>
+     <li><b>YouTube / Google:</b> open the <a href="https://security.google.com/settings/security/permissions" rel="noopener">Google security settings page</a> → Science Facts Studio → Delete all connections.</li>
+     <li><b>Instagram:</b> Settings and activity → Website permissions → Apps and websites → Active → Science Facts Studio → Remove.</li>
+    </ul>
+    <p>Once access is removed, the tokens stop working at once and the application can no longer act on your account.</p>
+    <h3>2. Ask us to delete stored data</h3>
+    <p>Email <span class="blank">contact email</span> with the subject "Delete my data" and the account username. We delete stored tokens, account details and statistics within 30 days and confirm by email. Videos already posted stay on your account until you delete them in the platform's app.</p>
+   </section>
+
+   <section id="contact">
+    <h2>Contact</h2>
+    <p>Science Facts Studio · <span class="blank">owner's full name</span> · Norway<br>Email: <span class="blank">contact email</span></p>
+   </section>
+
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="in">
+  <span>© 2026 Science Facts Studio</span>
+  <nav aria-label="Footer"><a href="#terms">Terms of service</a><a href="#privacy">Privacy policy</a><a href="#deletion">Data deletion</a><a href="#contact">Contact</a></nav>
+ </div>
+</footer>
+<script>{for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}</script>
+</body>
+</html>
